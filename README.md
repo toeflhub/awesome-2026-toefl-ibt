@@ -28,6 +28,7 @@
 - [r/ToeflAdvice](https://www.reddit.com/r/ToeflAdvice/) — Reddit community for TOEFL test-takers: score questions, study plans, and experience reports for the new format.
 - [The GradCafe Forum](https://forum.thegradcafe.com/) — Graduate admissions forum; the international-student and GRE/GMAT boards carry TOEFL score discussions, including what universities actually ask for.
 - [UsingEnglish Forum](https://www.usingenglish.com/forum/) — English-learning forum with a TOEFL discussion area; good for quick score and grammar questions.
+- [WinkLingo Shadowing Studio](https://winklingo.com/en/shadowing) - Free 4-accent (US/UK/AU/CA) listening & shadowing studio with WPM pacing and 333M+ YouTube spoken examples (no login required).
 
 ## University requirements data
 
